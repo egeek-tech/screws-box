@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.10.10](https://github.com/egeek-tech/screws-box/compare/v1.10.9...v1.10.10) (2026-12-02)
+
+
+### Bug Fixes
+
+* bump Go toolchain to 1.27.4 to clear GO-2026-6859 ([3039f71](https://github.com/egeek-tech/screws-box/commit/3039f7165916b52bdd20dd6d8ecc77d451671c16))
+* bump Go toolchain to 1.27.4 to clear GO-2026-6859 ([403d151](https://github.com/egeek-tech/screws-box/commit/403d15150b0ad85b46c24c2848a4dd7969b0b79a))
+
+
+### Dependencies
+
+* Bump actions/create-github-app-token from 3.3.0 to 3.4.0 ([9742bc6](https://github.com/egeek-tech/screws-box/commit/9742bc61694414bfdcf5c20ec5504af47ffdeee1))
+* Bump actions/setup-go from 7.0.0 to 7.1.0 ([3dfb33b](https://github.com/egeek-tech/screws-box/commit/3dfb33b2e25ae229dce1931d15bf825fb3b89590))
+* Bump docker/login-action from 4.7.0 to 4.8.0 ([003d5f9](https://github.com/egeek-tech/screws-box/commit/003d5f9976f3bcd937a67f84cdfefe98c71e4ca1))
+* Bump github.com/alicebob/miniredis/v2 from 2.40.0 to 2.41.0 ([0d617e8](https://github.com/egeek-tech/screws-box/commit/0d617e884e51ff0309f7df479c478d430cb1156e))
+* Bump golang.org/x/oauth2 from 0.37.0 to 0.38.0 ([85e23cf](https://github.com/egeek-tech/screws-box/commit/85e23cfe349ba665ce05a5f105e1a19fc4f32bb9))
+* Bump modernc.org/sqlite from 1.61.0 to 1.63.0 ([efbbf8f](https://github.com/egeek-tech/screws-box/commit/efbbf8f3cc625c57e84453f11f9d8305ede2b0c7))
+
 ## [1.10.9](https://github.com/egeek-tech/screws-box/compare/v1.10.8...v1.10.9) (2026-11-01)
 
 
