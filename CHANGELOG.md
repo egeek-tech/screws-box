@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.10.11](https://github.com/egeek-tech/screws-box/compare/v1.10.10...v1.10.11) (2026-12-13)
+
+
+### Bug Fixes
+
+* bump Go to 1.27.5 and go-jose to v4.1.9 to clear govulncheck advisories ([4164974](https://github.com/egeek-tech/screws-box/commit/416497447cb2c99a018f4231dab7e1afd11fd83f))
+* bump Go toolchain to 1.27.5 to clear stdlib advisories ([f0ff106](https://github.com/egeek-tech/screws-box/commit/f0ff106ef9d56fe4f55dd9407dcd73b138015d90))
+* **deps:** bump go-jose/v4 to v4.1.9 to clear GO-2026-6810/6812/6813 ([7d1a8e4](https://github.com/egeek-tech/screws-box/commit/7d1a8e4e28d61922b7d5148eeb28967347656c4c))
+
+
+### Dependencies
+
+* Bump modernc.org/sqlite from 1.63.0 to 1.64.0 ([e000c50](https://github.com/egeek-tech/screws-box/commit/e000c5035bc7b6a2259111d77bad27a414cea509))
+
 ## [1.10.10](https://github.com/egeek-tech/screws-box/compare/v1.10.9...v1.10.10) (2026-12-02)
 
 
