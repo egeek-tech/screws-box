@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.12](https://github.com/egeek-tech/screws-box/compare/v1.10.11...v1.10.12) (2026-12-13)
+
+
+### Dependencies
+
+* bump github.com/redis/go-redis/v9 from 9.23.0 to 9.24.1 ([8eee0d7](https://github.com/egeek-tech/screws-box/commit/8eee0d70fc90b7b29cd30d39fc0f4d4787e644b4))
+
 ## [1.10.11](https://github.com/egeek-tech/screws-box/compare/v1.10.10...v1.10.11) (2026-12-13)
 
 
