@@ -3,8 +3,8 @@ name: Release
 # screws-box release pipeline — release-please + container build + attestation.
 # Replaces the former hand-rolled bash version-bump / tag / GitHub-release logic.
 #
-# Phase 1 (job `release-please`): on every push to master, release-please scans
-# Conventional Commits since the last tag and either opens/updates a "Release PR",
+# Phase 1 (job `release-please`): on every push to master, and once a day, release-please
+# scans Conventional Commits since the last tag and either opens/updates a "Release PR",
 # or — when that Release PR is merged — pushes the vX.Y.Z tag, updates CHANGELOG.md,
 # the version marker in cmd/screwsbox/main.go and .release-please-manifest.json, and
 # creates the GitHub Release.
@@ -27,6 +27,9 @@ name: Release
 on:
   push:
     branches: [master]
+  # Picks up the bumps merged by dependabot-automerge.yml, which start no push run.
+  schedule:
+    - cron: "17 7 * * *"
 
 permissions:
   contents: read

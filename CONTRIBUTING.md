@@ -70,8 +70,8 @@ Examples:
 1. Create a topic branch from `master` (e.g. `fix-import-dupe-tags`).
 2. Push and open a Pull Request against `master`.
 3. CI must be green — the required checks are `lint`, `test`, `coverage`, and
-   `vulnerability` (the `build` job also runs) — and one approving review is
-   required.
+   `vulnerability` (the `build` job also runs). A maintainer reviews and merges
+   the PR; only Dependabot's patch and minor bumps merge on their own.
 4. As `feat` / `fix` commits land on `master`, release-please opens or updates a
    **Release PR**; merging that Release PR cuts the tag, the GitHub Release, and
    the signed `ghcr.io/egeek-tech/screws-box` image with a build-provenance

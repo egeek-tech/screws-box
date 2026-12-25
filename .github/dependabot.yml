@@ -1,9 +1,14 @@
+# dependabot-automerge.yml merges the minor and patch bumps once the required checks
+# pass; majors and Docker images wait for a human. The cooldown leaves 14 days for a
+# malicious release to be found.
 version: 2
 updates:
   - package-ecosystem: gomod
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 14
     commit-message:
       prefix: "deps"
     open-pull-requests-limit: 5
@@ -12,6 +17,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 14
     commit-message:
       prefix: "deps"
 
@@ -19,6 +26,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 14
     commit-message:
       prefix: "deps"
     open-pull-requests-limit: 5
