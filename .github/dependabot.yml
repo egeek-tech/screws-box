@@ -1,6 +1,7 @@
 # dependabot-automerge.yml merges the minor and patch bumps once the required checks
-# pass; majors and Docker images wait for a human. The cooldown leaves 14 days for a
-# malicious release to be found.
+# pass. The groups hold only those, so a major bump gets its own PR and waits for a
+# human, as every Docker image does. The cooldown leaves 14 days for a malicious
+# release to be found.
 version: 2
 updates:
   - package-ecosystem: gomod
@@ -9,6 +10,13 @@ updates:
       interval: weekly
     cooldown:
       default-days: 14
+    groups:
+      go-modules:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
     commit-message:
       prefix: "deps"
     open-pull-requests-limit: 5
@@ -19,6 +27,13 @@ updates:
       interval: weekly
     cooldown:
       default-days: 14
+    groups:
+      docker-images:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
     commit-message:
       prefix: "deps"
 
@@ -28,6 +43,13 @@ updates:
       interval: weekly
     cooldown:
       default-days: 14
+    groups:
+      actions:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
     commit-message:
       prefix: "deps"
     open-pull-requests-limit: 5
