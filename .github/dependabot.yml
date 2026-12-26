@@ -1,7 +1,7 @@
-# dependabot-automerge.yml merges the minor and patch bumps once the required checks
-# pass. The groups hold only those, so a major bump gets its own PR and waits for a
-# human, as every Docker image does. The cooldown leaves 14 days for a malicious
-# release to be found.
+# dependabot-automerge.yml merges the minor and patch bumps after CI has passed. The
+# groups hold only those, so a major bump gets its own PR and waits for a human. So
+# does every Docker image, and every PR that updates an action of the release workflow.
+# The cooldown leaves 14 days for a malicious release to be found.
 version: 2
 updates:
   - package-ecosystem: gomod
