@@ -61,7 +61,7 @@ jobs:
 
       - name: Run release-please
         id: release
-        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           token: ${{ steps.app-token.outputs.token }}
           config-file: release-please-config.json
@@ -79,7 +79,7 @@ jobs:
       attestations: write # write the provenance attestation
     steps:
       - name: Check out at the released tag
-        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v6.0.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v6.0.0
         with:
           ref: ${{ needs.release-please.outputs.tag_name }}
           persist-credentials: false
@@ -104,7 +104,7 @@ jobs:
       # provenance manifest; the signed attestation below is the source of truth.
       - name: Build and push image
         id: build
-        uses: docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a # v7.0.0
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.0.0
         with:
           context: .
           push: true
