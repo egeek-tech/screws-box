@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.10.12](https://github.com/egeek-tech/screws-box/compare/v1.10.11...v1.10.12) (2027-01-01)
+
+
+### Dependencies
+
+* Bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([31468ab](https://github.com/egeek-tech/screws-box/commit/31468ab6729e26f8db389a681b1c3efce192c622))
+* Bump codecov/codecov-action from 7.0.0 to 7.2.0 ([6b77b98](https://github.com/egeek-tech/screws-box/commit/6b77b98cdd81db72795db8a4155fd304d5cc9a40))
+* bump github.com/redis/go-redis/v9 from 9.23.0 to 9.24.1 ([8eee0d7](https://github.com/egeek-tech/screws-box/commit/8eee0d70fc90b7b29cd30d39fc0f4d4787e644b4))
+* Bump golang.org/x/crypto from 0.61.0 to 0.62.0 ([5d9a230](https://github.com/egeek-tech/screws-box/commit/5d9a230eaf1d25dc0eba4cc08bc3bff84d920180))
+* Bump the actions group with 3 updates ([d98ba99](https://github.com/egeek-tech/screws-box/commit/d98ba99bbff8635541d33e0cc18cb443b89e319d))
+
 ## [1.10.11](https://github.com/egeek-tech/screws-box/compare/v1.10.10...v1.10.11) (2026-12-13)
 
 
